@@ -1,0 +1,73 @@
+source_min_stripped.js:1748  GET https://a148883c-f4a6-4051-a1ab-f67049e9fc96-00-1gazhrviz5zu4.riker.replit.dev/user?av=150 404 (Not Found)
+(anonymous) @ source_min_stripped.js:1748
+performRequest @ source_min_stripped.js:1714
+await in performRequest
+performApiRequest @ source_min_stripped.js:1765
+getUserData @ source_min_stripped.js:1777
+(anonymous) @ source_min_stripped.js:1829
+next @ firebase-auth-compat.js:4530
+(anonymous) @ firebase-auth-compat.js:1306
+Promise.then
+registerStateListener @ firebase-auth-compat.js:1306
+onAuthStateChanged @ firebase-auth-compat.js:1254
+onAuthStateChanged @ firebase-auth-compat.js:4409
+firebaseInit @ source_min_stripped.js:1826
+596958 @ index_stripped.js:1607
+runEmAsmFunction @ index_stripped.js:4864
+_emscripten_asm_const_int @ index_stripped.js:4866
+$Bb @ index_stripped.wasm:0x15f736
+Module._app_init @ index_stripped.js:8164
+ccall @ index_stripped.js:7985
+(anonymous) @ index_stripped.js:1743
+doCallback @ index_stripped.js:3285
+done @ index_stripped.js:3297
+transaction.oncomplete @ index_stripped.js:2886Understand this error
+source_min_stripped.js:1748  GET https://a148883c-f4a6-4051-a1ab-f67049e9fc96-00-1gazhrviz5zu4.riker.replit.dev/games2?g=5DECAAB70F71EA92&cu=1&cp=1&av=150 404 (Not Found)
+(anonymous) @ source_min_stripped.js:1748
+performRequest @ source_min_stripped.js:1714
+await in performRequest
+performApiRequest @ source_min_stripped.js:1765
+firebaseReadCounts @ source_min_stripped.js:1417
+(anonymous) @ source_min_stripped.js:1833
+next @ firebase-auth-compat.js:4530
+(anonymous) @ firebase-auth-compat.js:1306
+Promise.then
+registerStateListener @ firebase-auth-compat.js:1306
+onAuthStateChanged @ firebase-auth-compat.js:1254
+onAuthStateChanged @ firebase-auth-compat.js:4409
+firebaseInit @ source_min_stripped.js:1826
+596958 @ index_stripped.js:1607
+runEmAsmFunction @ index_stripped.js:4864
+_emscripten_asm_const_int @ index_stripped.js:4866
+$Bb @ index_stripped.wasm:0x15f736
+Module._app_init @ index_stripped.js:8164
+ccall @ index_stripped.js:7985
+(anonymous) @ index_stripped.js:1743
+doCallback @ index_stripped.js:3285
+done @ index_stripped.js:3297
+transaction.oncomplete @ index_stripped.js:2886Understand this error
+source_min_stripped.js:1748  GET https://a148883c-f4a6-4051-a1ab-f67049e9fc96-00-1gazhrviz5zu4.riker.replit.dev/ledger?k=n1iiX9YJQMNWXwOlWcoNjzLahfO2.5DECAAB70F71EA92&av=150 404 (Not Found)
+(anonymous) @ source_min_stripped.js:1748
+performRequest @ source_min_stripped.js:1714
+await in performRequest
+performApiRequest @ source_min_stripped.js:1765
+firebaseReadLedger @ source_min_stripped.js:1443
+(anonymous) @ source_min_stripped.js:1836
+next @ firebase-auth-compat.js:4530
+(anonymous) @ firebase-auth-compat.js:1306
+Promise.then
+registerStateListener @ firebase-auth-compat.js:1306
+onAuthStateChanged @ firebase-auth-compat.js:1254
+onAuthStateChanged @ firebase-auth-compat.js:4409
+firebaseInit @ source_min_stripped.js:1826
+596958 @ index_stripped.js:1607
+runEmAsmFunction @ index_stripped.js:4864
+_emscripten_asm_const_int @ index_stripped.js:4866
+$Bb @ index_stripped.wasm:0x15f736
+Module._app_init @ index_stripped.js:8164
+ccall @ index_stripped.js:7985
+(anonymous) @ index_stripped.js:1743
+doCallback @ index_stripped.js:3285
+done @ index_stripped.js:3297
+transaction.oncomplete @ index_stripped.js:2886Understand this error
+firebase-storage-compat.js:889  GET https://firebasestorage.googleapis.com/v0/b/fancade-test.appspot.com/o/games%2F5DECAAB70F71EA92 404 (Not Found)

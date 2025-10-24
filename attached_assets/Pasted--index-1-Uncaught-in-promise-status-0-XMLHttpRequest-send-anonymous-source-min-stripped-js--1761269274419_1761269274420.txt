@@ -1,0 +1,134 @@
+(index):1 Uncaught (in promise) status-0
+XMLHttpRequest.send		
+(anonymous)	@	source_min_stripped.js:1748
+performRequest	@	source_min_stripped.js:1714
+await in performRequest		
+fetchUrl	@	source_min_stripped.js:1156
+596292	@	index_stripped.js:1545
+runEmAsmFunction	@	index_stripped.js:4864
+_emscripten_asm_const_int	@	index_stripped.js:4866
+$func1526	@	index_stripped.wasm:0x165918
+callUserCallback	@	index_stripped.js:5014
+runIter	@	index_stripped.js:5074
+MainLoop_runner	@	index_stripped.js:4993
+requestAnimationFrame		
+requestAnimationFrame	@	index_stripped.js:5094
+MainLoop_scheduler_rAF	@	index_stripped.js:4884
+MainLoop_runner	@	index_stripped.js:4995
+requestAnimationFrame		
+requestAnimationFrame	@	index_stripped.js:5094
+MainLoop_scheduler_rAF	@	index_stripped.js:4884
+MainLoop_runner	@	index_stripped.js:4995
+requestAnimationFrame		
+requestAnimationFrame	@	index_stripped.js:5094
+MainLoop_scheduler_rAF	@	index_stripped.js:4884
+MainLoop_runner	@	index_stripped.js:4995
+requestAnimationFrame		
+requestAnimationFrame	@	index_stripped.js:5094
+MainLoop_scheduler_rAF	@	index_stripped.js:4884
+MainLoop_runner	@	index_stripped.js:4995
+requestAnimationFrame		
+requestAnimationFrame	@	index_stripped.js:5094
+MainLoop_scheduler_rAF	@	index_stripped.js:4884
+MainLoop_runner	@	index_stripped.js:4995
+requestAnimationFrame		
+requestAnimationFrame	@	index_stripped.js:5094
+MainLoop_scheduler_rAF	@	index_stripped.js:4884
+MainLoop_runner	@	index_stripped.js:4995
+requestAnimationFrame		
+requestAnimationFrame	@	index_stripped.js:5094
+MainLoop_scheduler_rAF	@	index_stripped.js:4884
+MainLoop_runner	@	index_stripped.js:4995
+requestAnimationFrame		
+requestAnimationFrame	@	index_stripped.js:5094
+MainLoop_scheduler_rAF	@	index_stripped.js:4884
+MainLoop_runner	@	index_stripped.js:4995
+requestAnimationFrame		
+requestAnimationFrame	@	index_stripped.js:5094
+MainLoop_scheduler_rAF	@	index_stripped.js:4884
+MainLoop_runner	@	index_stripped.js:4995
+requestAnimationFrame		
+requestAnimationFrame	@	index_stripped.js:5094
+MainLoop_scheduler_rAF	@	index_stripped.js:4884
+MainLoop_runner	@	index_stripped.js:4995
+requestAnimationFrame		
+requestAnimationFrame	@	index_stripped.js:5094
+MainLoop_scheduler_rAF	@	index_stripped.js:4884
+MainLoop_runner	@	index_stripped.js:4995
+requestAnimationFrame		
+requestAnimationFrame	@	index_stripped.js:5094
+MainLoop_scheduler_rAF	@	index_stripped.js:4884
+MainLoop_runner	@	index_stripped.js:4995
+requestAnimationFrame		
+requestAnimationFrame	@	index_stripped.js:5094
+MainLoop_scheduler_rAF	@	index_stripped.js:4884
+MainLoop_runner	@	index_stripped.js:4995
+requestAnimationFrame		
+requestAnimationFrame	@	index_stripped.js:5094
+MainLoop_scheduler_rAF	@	index_stripped.js:4884
+MainLoop_runner	@	index_stripped.js:4995
+requestAnimationFrame		
+requestAnimationFrame	@	index_stripped.js:5094
+MainLoop_scheduler_rAF	@	index_stripped.js:4884
+MainLoop_runner	@	index_stripped.js:4995
+requestAnimationFrame		
+requestAnimationFrame	@	index_stripped.js:5094
+MainLoop_scheduler_rAF	@	index_stripped.js:4884
+MainLoop_runner	@	index_stripped.js:4995
+requestAnimationFrame		
+requestAnimationFrame	@	index_stripped.js:5094
+MainLoop_scheduler_rAF	@	index_stripped.js:4884
+MainLoop_runner	@	index_stripped.js:4995
+requestAnimationFrame		
+requestAnimationFrame	@	index_stripped.js:5094
+MainLoop_scheduler_rAF	@	index_stripped.js:4884
+MainLoop_runner	@	index_stripped.js:4995
+requestAnimationFrame		
+requestAnimationFrame	@	index_stripped.js:5094
+MainLoop_scheduler_rAF	@	index_stripped.js:4884
+MainLoop_runner	@	index_stripped.js:4995
+requestAnimationFrame		
+requestAnimationFrame	@	index_stripped.js:5094
+MainLoop_scheduler_rAF	@	index_stripped.js:4884
+MainLoop_runner	@	index_stripped.js:4995
+requestAnimationFrame		
+requestAnimationFrame	@	index_stripped.js:5094
+MainLoop_scheduler_rAF	@	index_stripped.js:4884
+MainLoop_runner	@	index_stripped.js:4995
+requestAnimationFrame		
+requestAnimationFrame	@	index_stripped.js:5094
+MainLoop_scheduler_rAF	@	index_stripped.js:4884
+MainLoop_runner	@	index_stripped.js:4995
+requestAnimationFrame		
+requestAnimationFrame	@	index_stripped.js:5094
+MainLoop_scheduler_rAF	@	index_stripped.js:4884
+MainLoop_runner	@	index_stripped.js:4995
+requestAnimationFrame		
+requestAnimationFrame	@	index_stripped.js:5094
+MainLoop_scheduler_rAF	@	index_stripped.js:4884
+MainLoop_runner	@	index_stripped.js:4995
+requestAnimationFrame		
+requestAnimationFrame	@	index_stripped.js:5094
+MainLoop_scheduler_rAF	@	index_stripped.js:4884
+MainLoop_runner	@	index_stripped.js:4995
+requestAnimationFrame		
+requestAnimationFrame	@	index_stripped.js:5094
+MainLoop_scheduler_rAF	@	index_stripped.js:4884
+MainLoop_runner	@	index_stripped.js:4995
+requestAnimationFrame		
+requestAnimationFrame	@	index_stripped.js:5094
+MainLoop_scheduler_rAF	@	index_stripped.js:4884
+MainLoop_runner	@	index_stripped.js:4995
+requestAnimationFrame		
+requestAnimationFrame	@	index_stripped.js:5094
+MainLoop_scheduler_rAF	@	index_stripped.js:4884
+MainLoop_runner	@	index_stripped.js:4995
+requestAnimationFrame		
+requestAnimationFrame	@	index_stripped.js:5094
+MainLoop_scheduler_rAF	@	index_stripped.js:4884
+MainLoop_runner	@	index_stripped.js:4995
+requestAnimationFrame		
+requestAnimationFrame	@	index_stripped.js:5094
+MainLoop_scheduler_rAF	@	index_stripped.js:4884
+MainLoop_runner	@	index_stripped.js:4995
+
